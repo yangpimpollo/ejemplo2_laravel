@@ -1,0 +1,7 @@
+
+.local_container {
+    /*background-image: url('../../public/img/fond1.jpg');*/
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
